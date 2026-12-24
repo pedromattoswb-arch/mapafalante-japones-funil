@@ -3,5 +3,6 @@ Disallow: /app
 Disallow: /k/
 Disallow: /obrigado
 Allow: /
+Allow: /
 
 Sitemap: https://mapafalante-japones.vercel.app/sitemap.xml
