@@ -1,6 +1,6 @@
 :root{
-  --ink:#1D2340;--ink2:#3A4166;--mut:#6B7194;--line:#E7E1D6;--cream:#FFF7EC;--paper:#FFFFFF;
-  --coral:#C2185B;--coral2:#FCE4EC;--sky:#3D6DF2;--mint:#22A58C;--sun:#F2A93B;--plum:#7C5CE6;--pink:#E0558F;
+  --ink:#1D2340;--ink2:#3A4166;--mut:#575D80;--line:#E7E1D6;--cream:#FFF7EC;--paper:#FFFFFF;
+  --coral:#B53A0B;--coral2:#FCE4EC;--sky:#3D6DF2;--mint:#127A67;--sun:#F2A93B;--plum:#7C5CE6;--pink:#E0558F;
   --r:18px;--sh:0 1px 0 rgba(29,35,64,.06),0 8px 24px rgba(29,35,64,.08);
   --fh:'Bricolage Grotesque','Noto Sans JP',system-ui,sans-serif;--fb:'Figtree','Noto Sans JP',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
 }

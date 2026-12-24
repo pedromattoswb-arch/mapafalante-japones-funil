@@ -1,3 +1,7 @@
 User-agent: *
 Disallow: /app
 Disallow: /k/
+Disallow: /obrigado
+Allow: /
+
+Sitemap: https://mapafalante-japones.vercel.app/sitemap.xml
